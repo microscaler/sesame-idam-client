@@ -4,6 +4,10 @@ All notable changes will be documented here.
 
 ## Unreleased
 
+- BRRTRouter v0.2.0 (was v0.1.1). This crate uses only `brrtrouter::http` and needed no code change for
+  BRRTRouter's shared-value types; a service must pin the same BRRTRouter release as this crate, or its
+  build carries two. `may` for this crate's own builds moves to the fork's 0.3.51 line (`131c693`), which
+  BRRTRouter v0.2.0 requires (`>=0.3.51, <0.3.52`).
 - `RedisStore`: a command that fails because a reused connection was closed
   while idle ("unexpected end of file") is retried once on a fresh connection
   instead of failing the request (pp: `session_unavailable` 503s on sign-in).
