@@ -342,7 +342,7 @@ checksum = "dc0b364ead1874514c8c2855ab558056ebfeb775653e7ae45ff72f28f8f3166c"
 [[package]]
 name = "brrtrouter"
 version = "0.1.0-alpha.1"
-source = "git+https://github.com/microscaler/BRRTRouter.git?tag=v0.1.1#ebf727e0007989569600b48b93af40ff15353acf"
+source = "git+https://github.com/microscaler/BRRTRouter.git?tag=v0.2.0#c8eba78723f544aa410665727a262c2ccdbc810f"
 dependencies = [
  "anyhow",
  "arc-swap",
@@ -1910,7 +1910,7 @@ checksum = "47e1ffaa40ddd1f3ed91f717a33c8c0ee23fff369e3aa8772b9605cc1d22f4c3"
 [[package]]
 name = "may"
 version = "0.3.51"
-source = "git+https://github.com/microscaler/may.git?rev=2156e046291dfd568797f10630ffbc74694d33aa#2156e046291dfd568797f10630ffbc74694d33aa"
+source = "git+https://github.com/microscaler/may.git?rev=131c69308cc6058b36c05954ebbaa7da5760d590#131c69308cc6058b36c05954ebbaa7da5760d590"
 dependencies = [
  "cfg-if",
  "core_affinity",
@@ -1953,7 +1953,7 @@ dependencies = [
 [[package]]
 name = "may_queue"
 version = "0.1.24"
-source = "git+https://github.com/microscaler/may.git?rev=2156e046291dfd568797f10630ffbc74694d33aa#2156e046291dfd568797f10630ffbc74694d33aa"
+source = "git+https://github.com/microscaler/may.git?rev=131c69308cc6058b36c05954ebbaa7da5760d590#131c69308cc6058b36c05954ebbaa7da5760d590"
 dependencies = [
  "crossbeam-utils",
  "rustversion",
