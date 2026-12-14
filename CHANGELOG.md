@@ -4,6 +4,9 @@ All notable changes will be documented here.
 
 ## Unreleased
 
+- `may` for this crate's own builds: the fork's 0.3.51 line at `68c73f2` (was `131c693`), which adds the
+  64 KB default coroutine stack and the fix for a cancel that a coroutine blocked in `WaitIo::wait_io`
+  swallowed. Still 0.3.51, as BRRTRouter v0.2.0 requires (`>=0.3.51, <0.3.52`).
 - BRRTRouter v0.2.0 (was v0.1.1). This crate uses only `brrtrouter::http` and needed no code change for
   BRRTRouter's shared-value types; a service must pin the same BRRTRouter release as this crate, or its
   build carries two. `may` for this crate's own builds moves to the fork's 0.3.51 line (`131c693`), which
